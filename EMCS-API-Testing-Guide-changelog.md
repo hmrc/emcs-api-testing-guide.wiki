@@ -1,3 +1,20 @@
+# 17 November 2023
+
+## Test scenarios updated
+
+### Additions
+The test scenarios have been updated with the following changes:
+
+* Test LRNs were added to the 'Submit a draft excise movement' endpoint.
+* Example XMLs were added to 'Submit a draft excise movement' and 'Submit a message' endpoints.
+
+### Removals
+
+* The error code test scenarios were removed for the 'Get excise movements' endpoint. They were considered early in development, and included in the Testing Guide in error. 
+
+### What impact does this have?
+The test scenarios contain more accurate information to enable more effective testing.
+
 # 09 November 2023
 
 ## Test scenarios updated
