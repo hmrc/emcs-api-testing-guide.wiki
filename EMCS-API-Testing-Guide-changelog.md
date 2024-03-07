@@ -1,3 +1,23 @@
+# 7 March 2024
+
+## Test Scenarios Updated
+
+### Additions
+* Testing scenarios for the 'Get excise movement' endpoint have been added.
+* More test scenarios have been added for the 'Get all messages' endpoint.
+* Testing scenarios for the 'Get information relating to an excise trader' endpoint have been added.
+
+### Updates
+* Examples of the 'Submit a draft excise movement' and 'Get all movements' endpoints have been updated to include the movement ID.
+* Examples of XML validation errors have been added for the 'Submit a draft excise movement' and 'Submit a message for an excise movement' endpoint.
+* 'Get all messages' has been updated to reflect that it is now driven by the movement ID instead of the local reference number.
+* The scenarios listed in the 'Get all messages' section has been updated to include information on what messages will be returned by the scenario.
+
+### What impact does this have?
+You can use the testing guide to test the 'Get excise movement' and 'Get information relating to an excise trader' endpoints.
+You can use the testing guide to test using movement IDs.
+You can use the testing guide to test more 'Get all messages' scenarios
+
 # 17 November 2023
 
 ## Test scenarios updated
