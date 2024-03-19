@@ -1,3 +1,22 @@
+# 19 March 2024
+
+## Updates for FS4.1, Push Notifications and Create Test User API
+
+### Additions
+* New Push Notifications testing guide
+
+### Updates
+* Updated Schemas, and example XML messages for FS4.1
+* Fixed the Create Test User API to now take an `exciseNumber` instead of using the `eoriNumber` field
+  > Existing test users created with the legacy `eoriNumber` temporary solution will still work for EMCS API
+
+### What impact does this have?
+You can now get notifications via the PPNS API for messages received
+
+Examples and XSD schemas now align with DDNEA version 3.14 (FS4.1)
+
+Test users can now be created using the Create Test User API by using the `exciseNumber` field in the request
+
 # 7 March 2024
 
 ## Test Scenarios Updated
