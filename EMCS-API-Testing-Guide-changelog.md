@@ -4,6 +4,7 @@
 
 ### Additions
 * New Push Notifications testing guide
+* New testing scenario for endpoint to get a specific message XML body for a movement
 
 ### Updates
 * Updated Schemas, and example XML messages for FS4.1
