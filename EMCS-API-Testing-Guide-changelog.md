@@ -1,3 +1,31 @@
+# 20 June 2024
+
+## Updates based on third party developer's feedback
+
+### Additions
+* A new query filter `traderType` has been added to the Get Movements and Get Messages for a Movement Endpoints
+* A message recipient ERN field has been added to the Message response in the Get Messages for a Movement Endpoint
+
+### Updates
+* The groupings of the well-known LRN test scenarios have been removed. LRNs can now be submitted in any order and no longer need to be submitted in groups
+* The time delay to get messages back from the stub for the well-known LRNs has been reduced
+* Response formats have been tidied up and made consistent
+* Pre-validate trader Endpoint explicitly states that there is a limit of 10 products that can be validated against a Trader
+
+### Removals
+* The movement `status` field has been removed from responses
+* Forbidden (403) error responses have been removed from the Get Movements and Pre-validate Trader Endpoints
+* Mandatory headers have been removed from the Pre-validate trader Endpoint 
+
+  > these were accidentally added to the documentation, but are not relevant to third party developers
+
+### What impact does this have?
+New features have been added based on feedback we received from third party developers.
+
+The test scenarios are now a lot easier (and quicker) to get messages back for the well-known LRNs.
+
+The documentation has been made consistent and correctly reflects what has been implemented.
+
 # 19 March 2024
 
 ## Updates for FS4.1, Push Notifications and Create Test User API
