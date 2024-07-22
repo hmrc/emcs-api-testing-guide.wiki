@@ -1,3 +1,13 @@
+# 22 July 2024
+
+## Minor update to testing guide
+
+### Additions
+* A new test scenario demonstrating an IE802 (Reminder) being returned has been added
+
+### What impact does this have?
+A new scenario returning an IE801 and IE802 has been added to the [test scenarios](https://developer.service.hmrc.gov.uk/guides/emcs-api-testing-guide/documentation/test-scenarios.html#get-messages-test-scenarios)
+
 # 20 June 2024
 
 ## Updates based on third party developer's feedback
